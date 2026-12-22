@@ -23,14 +23,24 @@ Growth of the size of government, and its role in the economy. Expansion of fede
 
 Partisan conflict, slavery, a civil war, two world wars presented many challenges to the constitutional order. Yet throughout this turmoil, regular elections continued to be held, representatives were elected to office, and the government continued to operate. 
 
+# 1. The politics of the Constitution, 1787-89
+The delegates agreed that good government needed to protect liberty, property, individual rights, although exactly what these terms meant remained open for debate. 
 
+The delegates distrusted popular democracy (where ordinary citizens directly make political decisions), yet sought to create a representative republic, based on popular sovereignty (the ultimate source of government authority is the people). They worried that:
+- Ordinary voters might make decisions based on emotion rather than careful judgment.
+- A majority could use its power to oppress minorities.
+- Popular passions could lead to unstable government.
+- Politicians might manipulate public opinion to gain power.
 
+The American Revolution (1765-1783) was the political and military upheaval in which thirteen British colonies in North America broke away from Great Britain to form the United States of America.
 
+In the 1700s, a wave of European philosophy called the Enlightenment reshaped how educated colonists thought about power. Thinkers like John Locke, Montesquieu, and Jean-Jacques Rousseau argued that:
+- Power comes from the people, not God: Kings used to rule by "divine right." Enlightenment thinkers flipped this, arguing for a social contract - governments exist only with the consent of the governed, and if a ruler violates natural rights, the people have the right to overthrow them.
+- Power must be divided: Montesquieu argued that putting all power in one person's hands (a king) inevitably leads to tyranny. This directly inspired the U.S. system of checks and balances (Executive, Legislative, and Judicial branches).
 
+Elite political leaders encouraged, although at times with trepidation, mob actions. (Wealthy leaders needed angry street mobs to force Britain to back down, even though they nervously feared those same crowds might eventually turn on them.)
 
-
-
-
+Thomas Paine's Common Sense, a revolutionary pamphlet published in 1776 declaring democracy was common sense, and Jefferson's Declaration of Independence manifested an egalitarian impulse expressed in the American Revolution. After the war, all authority, except that of the people, appeared to come under assault. 
 
 
 
