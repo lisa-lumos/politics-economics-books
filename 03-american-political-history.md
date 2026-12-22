@@ -1,4 +1,4 @@
-American political summary, a very short introduction. By Donald Critchlow. 
+American political history, a very short introduction. By Donald Critchlow. 
 
 # Introduction
 4 recurring themes that have shaped American political history:
