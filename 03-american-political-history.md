@@ -42,6 +42,34 @@ Elite political leaders encouraged, although at times with trepidation, mob acti
 
 Thomas Paine's Common Sense, a revolutionary pamphlet published in 1776 declaring democracy was common sense, and Jefferson's Declaration of Independence manifested an egalitarian impulse expressed in the American Revolution. After the war, all authority, except that of the people, appeared to come under assault. 
 
+The colonial practice of dividing power among independent executive, legislative, and judicial branches continued. (The three branches started because the colonies copied Britain's King-Parliament-Courts structure, adapted it to govern themselves across the ocean, and later codified it using Montesquieu's theory of checks and balances.)
+
+The delegates at the Constitutional Convention of 1787 believed the Articles of Confederation had failed, because the national government was intentionally made too weak to survive. Designed during the Revolutionary War by people terrified of creating another tyrannical king, the Articles created a loose "league of friendship" among thirteen independent states, rather than a unified country.
+
+The national government had no power to tax, regulate trade, enforce laws, or stop armed uprisings like Shays' Rebellion, leaving the young country broke, divided, and vulnerable.
+
+The Articles of Confederation created a weak central government in which the 13 states retained most power. Congress lacked taxing authority, executive and judicial branches, and control over interstate commerce. Unequal population representation and the requirement of unanimous state approval for amendments made effective governance difficult.
+
+In 1787, Madison's institutional solution established a representative government that was distanced from direct democracy, carefully balanced among three branches - Congress, the presidency, and the judiciary - and empowered the federal government to regulate interstate commerce. He proposed increasing federal power, while creating a government that served as referee to adjudicate sectional, social, and political interests.
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
