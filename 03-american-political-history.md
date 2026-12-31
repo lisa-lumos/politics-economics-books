@@ -50,14 +50,41 @@ The national government had no power to tax, regulate trade, enforce laws, or st
 
 The Articles of Confederation created a weak central government in which the 13 states retained most power. Congress lacked taxing authority, executive and judicial branches, and control over interstate commerce. Unequal population representation and the requirement of unanimous state approval for amendments made effective governance difficult.
 
-In 1787, Madison's institutional solution established a representative government that was distanced from direct democracy, carefully balanced among three branches - Congress, the presidency, and the judiciary - and empowered the federal government to regulate interstate commerce. He proposed increasing federal power, while creating a government that served as referee to adjudicate sectional, social, and political interests.
+In 1787, Madison's institutional solution established a representative government that was distanced from direct democracy, carefully balanced among three branches - Congress, the presidency, and the judiciary - and empowered the federal government to regulate interstate commerce. He proposed increasing federal power, while creating a government that served as referee to adjudicate sectional, social, and political interests. They reached a compromise that provided states with equal representation in the Senate, and proportional representation based on population in the House.
+
+Southern states demanded that slaves be counted for apportioning representation, based on population in the House. As a plum to the South, slaves were counted as 3/5 of their total number, thereby ensuring larger slaveholder representation in the House. In another compromise, the convention agreed that Congress could not prohibit the importation of slaves prior to 1808.
+
+Voter qualifications were determined by each state, and varied considerably. 
+
+Anti-Federalist fears of centralized government. Ratification of the Constitution gained easy victories in early state conventions. The Constitution faced strong opposition, but gradually gained approval from all 13 states. New Hampshire became the ninth state to ratify, making the Constitution officially adoptable. Virginia and New York followed after difficult and close votes. North Carolina and eventually Rhode Island also ratified. Meanwhile, George Washington was elected president without opposition in 1789.
+
+The ratification debate left lasting political divisions. Anti-Federalists gained seats in the First Congress, and their demand for protections against government overreach led to the adoption of the Bill of Rights in 1791. Its ten amendments protected individual liberties and limited federal government power.
+
+# 2. Contentious People and Factious Parties in the Early Republic, 1789-1824
 
 
- 
 
 
 
 
+
+
+
+
+
+# 3. The Age of Democracy, 1816-1844
+
+# 4. The Politics of Slavery: Prelude to the Civil War, 1844-1860
+
+# 5. Politics in War and Reconstruction, 1861-1876
+
+# 6. Gilded Age Frustration and the Progressive Response, 1877-1918
+
+# 7. Affluence, Depression, and World War, 1920-1945
+
+# 8. Early Cold War Politics, 1946-1974
+
+# 9. Tumultuous politics continued, 1974-present
 
 
 
